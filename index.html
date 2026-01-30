@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Comercial Gómez</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🍊 COMERCIAL GOMEZ</div>
+    <nav class="menu">
+        <a onclick="mostrarInicio()">Inicio</a>
+        <a onclick="mostrarSobre()">Sobre nosotros</a>
+        <a onclick="mostrarAutores()">Autores</a> <a href="#productos">Productos</a>
+        <a href="#contacto" class="btn-nav">Contacto</a>
+    </nav>
+</header>
+
+<div id="inicio">
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Frutas <span>frescas</span> todos los días</h1>
+            <p>"Bienvenidos a Comercial Gomez,su destino integral para encontrar variedad,calidad y precios competitivos. Nuestra mision es facilitar su dia a dia a traves de un servicio eficiente". </p>  
+       <button onclick="document.getElementById('productos').scrollIntoView()">Ver productos</button>
+        </div>
+    </section>
+
+    <section id="productos">
+        <h2>Nuestros productos</h2>
+        <div class="products" id="listaProductos"></div>
+    </section>
+</div>
+
+<section id="sobre" style="display:none;">
+    <h2>Sobre Comercial Gómez</h2>
+    <p><strong>Comercial Gómez</strong> es un proyecto de grado de la carrera de Informatica.Simula una tienda virtual de frutas, carrito de compras,selección por kilo o libra y envío de pedidos por wassap,demostrando el uso práctico de la programación web en negocios reales.</p>
+    <button onclick="mostrarInicio()">⬅ Volver</button>
+</section>
+
+<section id="autores-seccion" style="display:none;" class="seccion-autores">
+    <div class="proyecto-info">
+        <h2>Desarrolo del Proyecto</h2>
+        <p class="descripcion-proceso">
+           en Informatica realizamos un proyecto de grado que consiste en una pagina web comercial,  para obtener el titulo bachiller, este proyecto lo hemos elaborado con HTML, CSS, JAVA SCRIPT.
+        </p>
+    </div>
+
+    <div class="autores-grid">
+        <div class="autor-card">
+            <div class="img-container"><img src="jeniffer.jpeg" alt="jeniffer"></div>
+            <h3>Jeniffer Cruz</h3>
+        </div>
+        <div class="autor-card">
+            <div class="img-container"><img src="zuleyka.jpeg" alt=zuleyka"></div>
+            <h3>Zuleika Dominguez </h3>
+        </div>
+        <div class="autor-card">
+            <div class="img-container"><img src="iraxtze.jpeg" alt="iraxtze"></div>
+            <h3>Iratxe Paredes</h3>
+        </div>
+    </div>
+    <br>
+    <button onclick="mostrarInicio()" class="btn-volver">⬅ Volver al Inicio</button>
+</section>
+
+<section class="ubicacion" id="contacto">
+    <h2>📍 Nuestra ubicación</h2>
+    <p>Páez y Guabo, entre <strong>Kleber Franco</strong></p>
+
+    <div class="mapa">
+        <iframe src="https://www.google.com/maps?q=Páez%20y%20Guabo&output=embed"></iframe>
+    </div>
+</section>
+
+<div class="carrito">
+    <h3>🛒 Carrito</h3>
+    <input type="text" id="nombre" placeholder="Nombre del comprador">
+    <ul id="carritoLista"></ul>
+    <div class="total">Total: $<span id="total">0.00</span></div>
+    <button class="btn-enviar" onclick="enviarPedido()">Enviar pedido</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

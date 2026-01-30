@@ -1,0 +1,242 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif
+}
+
+body{background:#fff;color:#333}
+
+/* HEADER */
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+box-shadow:0 5px 25px rgba(0,0,0,.1);
+position:sticky;
+top:0;
+background:#fff;
+z-index:10
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:#ff9800
+}
+
+.menu a{
+margin:0 14px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+padding:8px 14px;
+border-radius:20px;
+transition:.3s;
+cursor:pointer
+}
+
+.menu a:hover{
+background:#fff3e0;
+color:#ff9800
+}
+
+.btn-nav{
+background:#ff9800;
+color:white!important
+}
+
+.btn-nav:hover{background:#e68900}
+
+/* HERO */
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:70px
+}
+.hero-text{max-width:50%}
+.hero-text h1{font-size:44px}
+.hero-text span{color:#ff9800}
+.hero-text p{margin:20px 0;color:#666;line-height:1.6}
+.hero-text button{
+background:#ff9800;
+color:white;
+border:none;
+padding:14px 34px;
+border-radius:30px;
+cursor:pointer;
+font-size:16px
+}
+
+/* SECCIONES */
+section{padding:60px}
+.subtitle{color:#777;margin-bottom:30px}
+
+/* PRODUCTOS */
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:25px
+}
+.card{
+background:white;
+padding:20px;
+text-align:center;
+border-radius:18px;
+box-shadow:0 8px 22px rgba(0,0,0,.08)
+}
+.card img{
+width:70px;
+height:70px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:10px
+}
+.price{color:#ff9800;font-weight:bold}
+.card select,.card button{
+margin-top:8px;
+padding:6px 14px;
+border-radius:20px;
+border:none
+}
+.card select{border:1px solid #ccc}
+.card button{
+background:#25D366;
+color:white;
+cursor:pointer
+}
+
+/* SOBRE */
+#sobre{
+display:none;
+max-width:900px;
+margin:auto;
+line-height:1.8
+}
+#sobre h2{
+text-align:center;
+color:#ff9800;
+margin-bottom:25px
+}
+#sobre button{
+margin-top:30px;
+background:#ff9800;
+color:white;
+border:none;
+padding:12px 30px;
+border-radius:25px;
+cursor:pointer
+}
+
+/* CARRITO */
+.carrito{
+position:fixed;
+right:20px;
+top:130px;
+background:white;
+padding:20px;
+width:260px;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,.2)
+}
+.carrito h3{text-align:center}
+.carrito ul{list-style:none}
+.carrito li{
+display:flex;
+justify-content:space-between;
+font-size:14px;
+margin-bottom:6px
+}
+.carrito li button{
+background:red;
+color:white;
+border:none;
+border-radius:50%;
+width:20px;
+height:20px;
+cursor:pointer
+}
+.total{font-weight:bold;margin-top:10px}
+.btn-enviar{
+margin-top:10px;
+width:100%;
+background:#25D366;
+color:white;
+border:none;
+padding:10px;
+border-radius:20px;
+cursor:pointer
+}
+
+/* UBICACIÓN */
+.ubicacion{text-align:center;background:#fff7ec}
+.mapa iframe{
+width:100%;
+height:350px;
+border:0;
+border-radius:15px
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+.hero{flex-direction:column;text-align:center}
+.hero-text{max-width:100%}
+.carrito{position:static;width:100%;margin-top:30px}
+}
+.seccion-autores {
+    padding: 60px 20px;
+    min-height: 80vh;
+    text-align: center;
+    /* Fondo con degradado moderno */
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.proyecto-info {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.autores-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.autor-card {
+    background: #ffffff;
+    border-bottom: 5px solid #4CAF50; /* Línea verde inferior */
+    padding: 20px;
+    border-radius: 15px;
+    width: 260px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.autor-card:hover {
+    transform: scale(1.05);
+}
+
+.img-container img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid #4CAF50;
+}
+
+.rol {
+    color: #4CAF50;
+    font-size: 0.8em;
+    font-weight: bold;
+    text-transform: uppercase;
+}
